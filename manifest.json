@@ -1,0 +1,12 @@
+{
+  "display_name": "Tokyo Ghoul Tracker",
+  "loading_order": 60,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "orion (made for Tokyo Ghoul: Living World)",
+  "version": "0.3.1",
+  "homePage": "",
+  "auto_update": false
+}
